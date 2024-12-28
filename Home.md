@@ -1,6 +1,11 @@
 [Welcome to the nuct-cc-many-body-methods wiki!
 ](https://github.com/composarc/nuct-cc-many-body-methods/wiki/home)
 
+https://en.wikipedia.org/wiki/Three-body_problem
+
+[![threebodyeffect](https://en.wikipedia.org/wiki/Three-body_problem)](https://upload.wikimedia.org/wikipedia/commons/5/5a/5_4_800_36_downscaled.gif
+)
+
 https://composarc.github.io/nuct-cc-many-body-methods/doc/web/course.html
 
 ![image](https://github.com/user-attachments/assets/3f6b9466-69bc-41a6-b4e0-1c27ffe23da6)
