@@ -135,3 +135,17 @@ HTML:
 [Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/forces/html/forces-bs.html)
 iPython notebook (useful for running codes interactively):
 [ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/forces/ipynb/forces.ipynb)
+
+bariongenesisn & used baryon symbols in Classicmusic
+
+https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/bariongenesis_&_used_barion_symbols_in_MOCEKBAP.txt
+
+
+
+https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/lockun-matsubara55.pdf
+
+
+
+https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/chapt7.pdf
+
+
