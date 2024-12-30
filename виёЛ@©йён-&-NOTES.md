@@ -1,6 +1,9 @@
 https://github.com/composarc/nuct-cc-many-body-methods/wiki/
 
 
+https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/bariongenesis_&_used_barion_symbols_in_MOCEKBAP.txt
+
+
 виёЛ@©йён & NOTES  
 
 виёЛ @© йён = fjöl atc IöN  ⚏ YoN
