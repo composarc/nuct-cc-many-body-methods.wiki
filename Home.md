@@ -157,7 +157,17 @@ https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/lockun-mats
 ![image](https://github.com/user-attachments/assets/7c1afdaf-2661-4f74-9473-31fdd18534e8)
 
 
+ 
+ 
+
+MATSUbARIAN TIME on d'wordginal Physic Chemie Pycckuü  "₽_RussiAჼ"
+
+
+https://www.mit.edu/~levitov/book/
+
+
 https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/chapt7.pdf
+
 
 
 
