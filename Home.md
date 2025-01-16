@@ -3,7 +3,7 @@
 
 [better gif image](https://composarc.github.io/nuct-cc-many-body-methods/doc/web/images/baryongenesis_3b_three_bodys_effect.gif)
 
-
+![see](https://github.com/composarc/nuct-cc-many-body-methods/blob/gh-pages/doc/web/images/baryongenesis_3b_three_bodys_effect.gif)
 
 ![5_4_800_36_downscaled-ezgif com-optimize](https://github.com/user-attachments/assets/d4ace97a-9a20-40a4-9511-2e2da88fab7e)
 
