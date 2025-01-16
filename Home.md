@@ -1,6 +1,7 @@
 [Welcome to the nuct-cc-many-body-methods wiki!
 ](https://github.com/composarc/nuct-cc-many-body-methods/wiki/home)
 
+![better gif image](https://composarc.github.io/nuct-cc-many-body-methods/doc/web/images/baryongenesis_3b_three_bodys_effect.gif)
 
 
 
