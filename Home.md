@@ -1,6 +1,11 @@
 [Welcome to the nuct-cc-many-body-methods wiki!
 ](https://github.com/composarc/nuct-cc-many-body-methods/wiki/home)
 
+
+![5_4_800_36_downscaled-ezgif com-optimize](https://github.com/user-attachments/assets/d4ace97a-9a20-40a4-9511-2e2da88fab7e)
+
+
+
 https://en.wikipedia.org/wiki/Three-body_problem
 
 [![threebodyeffect](https://en.wikipedia.org/wiki/Three-body_problem)](https://upload.wikimedia.org/wikipedia/commons/5/5a/5_4_800_36_downscaled.gif
@@ -144,8 +149,13 @@ https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/bariongenes
 
 https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/lockun-matsubara55.pdf
 
+![image](https://github.com/user-attachments/assets/f0df6918-59d9-4ebe-9adf-69d15b2ae396)
+
+![image](https://github.com/user-attachments/assets/7c1afdaf-2661-4f74-9473-31fdd18534e8)
 
 
 https://composarc.github.io/nuct-cc-many-body-methods/doc/src/forces/chapt7.pdf
+
+
 
 
