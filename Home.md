@@ -17,7 +17,7 @@ https://en.wikipedia.org/wiki/Three-body_problem
 )
 
 https://composarc.github.io/nuct-cc-many-body-methods/doc/web/course.html
-
+https://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html
 ![image](https://github.com/user-attachments/assets/3f6b9466-69bc-41a6-b4e0-1c27ffe23da6)
 
 ![image](https://github.com/user-attachments/assets/cafccfa3-56b0-46e8-9a6f-b70693aa48da)
