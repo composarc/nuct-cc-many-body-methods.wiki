@@ -1,5 +1,6 @@
-[Welcome to the nuct-cc-many-body-methods wiki!
-](https://github.com/composarc/nuct-cc-many-body-methods/wiki/home)
+[Welcome to the nuct-cc-many-body-methods wiki!](https://github.com/composarc/nuct-cc-many-body-methods/wiki/home)
+
+lokalt: L:\Umstwenni_R₽\3body_1968
 
 better to explore at https://github.com/barionleg/Course2ManyBodyMethods/wiki
 
