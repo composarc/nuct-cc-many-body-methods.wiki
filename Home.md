@@ -18,7 +18,7 @@ https://en.wikipedia.org/wiki/Three-body_problem
 )
 
 https://composarc.github.io/nuct-cc-many-body-methods/doc/web/course.html
-https://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html
+https://composarc.github.io/nuct-cc-many-body-methods/doc/pub/intro/html/intro.html
 ![image](https://github.com/user-attachments/assets/3f6b9466-69bc-41a6-b4e0-1c27ffe23da6)
 
 ![image](https://github.com/user-attachments/assets/cafccfa3-56b0-46e8-9a6f-b70693aa48da)
@@ -46,107 +46,107 @@ The teaching material is produced in various formats for printing and on-screen 
 Material for the Many-body theory course
 Introduction and motivation
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/pdf/intro-print.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/intro/pdf/intro-print.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/html/intro-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/intro/html/intro.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/intro/html/intro-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/intro/ipynb/intro.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/intro/ipynb/intro.ipynb)
 Reminder on second quantization
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/secondquant/pdf/secondquant-print.pdf)
-[Wim Dickhoff's preparatory material](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/secondquant/pdf/WimDickhofPreparatory.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/secondquant/pdf/secondquant-print.pdf)
+[Wim Dickhoff's preparatory material](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/secondquant/pdf/WimDickhofPreparatory.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/secondquant/html/secondquant.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/secondquant/html/secondquant-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/secondquant/html/secondquant.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/secondquant/html/secondquant-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/secondquant/ipynb/secondquant.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/secondquant/ipynb/secondquant.ipynb)
 How to build a numerical project and project proposals for the course
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/proj-print.pdf)
-[Notes for the Green's funtion projects](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/GF-proj-print.pdf)
-[Fortran 90 test program for using derived types and storage of interaction and t2 amplitudes](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/module_test.f90)
-[Added TBMEs for the Minnesota potential for Nmax = 3 hw = 22 MeV](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/vnn_minn.tar.gz)
-[Example of FORTRAN code for solving the pairing model](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/Pairing_GF_CC.f90)and [results](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/pdf/Pairing_results.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/pdf/proj-print.pdf)
+[Notes for the Green's funtion projects](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/pdf/GF-proj-print.pdf)
+[Fortran 90 test program for using derived types and storage of interaction and t2 amplitudes](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/pdf/module_test.f90)
+[Added TBMEs for the Minnesota potential for Nmax = 3 hw = 22 MeV](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/pdf/vnn_minn.tar.gz)
+[Example of FORTRAN code for solving the pairing model](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/pdf/Pairing_GF_CC.f90)and [results](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/pdf/Pairing_results.pdf)
 [Link to C++ code for ADC(2) and CCD in finite nuclei](http://personal.ph.surrey.ac.uk/~cb0023/bcdor/)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/html/proj.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/html/proj-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/html/proj.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/html/proj-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/proj/ipynb/proj.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/proj/ipynb/proj.ipynb)
 Hartree-Fock theory
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/hfock/pdf/hfock-print.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/hfock/pdf/hfock-print.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/hfock/html/hfock.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/hfock/html/hfock-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/hfock/html/hfock.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/hfock/html/hfock-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/hfock/ipynb/hfock.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/hfock/ipynb/hfock.ipynb)
 Full configuration interaction theory
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/fci/pdf/fci-print.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/fci/pdf/fci-print.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/fci/html/fci.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/fci/html/fci-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/fci/html/fci.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/fci/html/fci-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/fci/ipynb/fci.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/fci/ipynb/fci.ipynb)
 Many-body perturbation theory
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/mbpt/pdf/mbpt-print.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/mbpt/pdf/mbpt-print.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/mbpt/html/mbpt.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/mbpt/html/mbpt-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/mbpt/html/mbpt.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/mbpt/html/mbpt-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/mbpt/ipynb/mbpt.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/mbpt/ipynb/mbpt.ipynb)
 Coupled cluster theory
 LaTeX PDF for printing/viewing:
-[Morten Hjorth-jensen's first lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/pdf/cc-print.pdf)
-[Gaute Hagen's lecture 3](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/pdf/Lecture3_TALENT_Ab-Initio+3NFs_GH.pdf)
-[Gaute Hagen's lecture 4](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/pdf/Lecture4_TALENT_CCEI_GH.pdf)
-[Gaute Hagen's lecture 5](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/pdf/Lecture5_TALENT_OQS_Reactions_GH.pdf)
+[Morten Hjorth-jensen's first lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/pdf/cc-print.pdf)
+[Gaute Hagen's lecture 3](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/pdf/Lecture3_TALENT_Ab-Initio+3NFs_GH.pdf)
+[Gaute Hagen's lecture 4](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/pdf/Lecture4_TALENT_CCEI_GH.pdf)
+[Gaute Hagen's lecture 5](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/pdf/Lecture5_TALENT_OQS_Reactions_GH.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/html/cc.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/html/cc-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/html/cc.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/html/cc-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/cc/ipynb/cc.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/cc/ipynb/cc.ipynb)
 Green's function theory
 LaTeX PDF for printing/viewing:
-[Carlo Barbieri's background material](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/gf/pdf/carlobg.pdf)
-[Carlo Barbieri's first lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/gf/pdf/carlo1.pdf)
-[Carlo Barbieri's second lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/gf/pdf/carlo2.pdf)
-[Carlo Barbieri's third lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/gf/pdf/carlo3.pdf)
-[Carlo Barbieri's fourth and fifth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/gf/pdf/carlo45.pdf)
-[Carlo Barbieri's sixth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/gf/pdf/carlo6.pdf)
+[Carlo Barbieri's background material](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/gf/pdf/carlobg.pdf)
+[Carlo Barbieri's first lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/gf/pdf/carlo1.pdf)
+[Carlo Barbieri's second lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/gf/pdf/carlo2.pdf)
+[Carlo Barbieri's third lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/gf/pdf/carlo3.pdf)
+[Carlo Barbieri's fourth and fifth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/gf/pdf/carlo45.pdf)
+[Carlo Barbieri's sixth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/gf/pdf/carlo6.pdf)
 Infinite nuclear matter
 LaTeX PDF for printing/viewing:
-[Morten Hjorth-Jensen's background material on infinite systems](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/inf-print.pdf)
-[Gaute Hagen's first and second lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/Lectures1-2_TALENT_NuclearMatter_GH.pdf)
-[Artur Polls' first lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/artur1.pdf)
-[Artur Polls' second lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/artur2.pdf)
-[Artur Polls' third lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/artur3.pdf)
-[Artur Polls' fourth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/artur4.pdf)
-[Artur Polls' fifth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/pdf/artur5.pdf)
+[Morten Hjorth-Jensen's background material on infinite systems](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/inf-print.pdf)
+[Gaute Hagen's first and second lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/Lectures1-2_TALENT_NuclearMatter_GH.pdf)
+[Artur Polls' first lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/artur1.pdf)
+[Artur Polls' second lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/artur2.pdf)
+[Artur Polls' third lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/artur3.pdf)
+[Artur Polls' fourth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/artur4.pdf)
+[Artur Polls' fifth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/pdf/artur5.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/html/inf.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/html/inf-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/html/inf.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/html/inf-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/inf/ipynb/inf.ipynb)
+[ipynb file](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/inf/ipynb/inf.ipynb)
 Dispersive optical model and correlations and experiment
 LaTeX PDF for printing/viewing:
-[Wim Dickhoff's first lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/dom/pdf/wim1.pdf)
-[Wim Dickhoff's second lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/dom/pdf/wim2.pdf)
-[Wim Dickhoff's third lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/dom/pdf/wim3.pdf)
-[Wim Dickhoff's fourth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/dom/pdf/TALENT_WD_4.pdf)
-[Wim Dickhoff's fifth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/dom/pdf/wim5.pdf)
-[Wim Dickhoff's sixth lecture](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/dom/pdf/wim6.pdf)
+[Wim Dickhoff's first lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/dom/pdf/wim1.pdf)
+[Wim Dickhoff's second lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/dom/pdf/wim2.pdf)
+[Wim Dickhoff's third lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/dom/pdf/wim3.pdf)
+[Wim Dickhoff's fourth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/dom/pdf/TALENT_WD_4.pdf)
+[Wim Dickhoff's fifth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/dom/pdf/wim5.pdf)
+[Wim Dickhoff's sixth lecture](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/dom/pdf/wim6.pdf)
 Simple overview of nuclear forces
 LaTeX PDF for printing/viewing:
-[Standard one-page format](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/forces/pdf/forces-print.pdf)
+[Standard one-page format](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/forces/pdf/forces-print.pdf)
 HTML:
-[Solarized style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/forces/html/forces.html)
-[Bootstrap style](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/forces/html/forces-bs.html)
+[Solarized style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/forces/html/forces.html)
+[Bootstrap style](http://composarc.github.io/nuct-cc-many-body-methods/doc/pub/forces/html/forces-bs.html)
 iPython notebook (useful for running codes interactively):
-[ipynb file](http://nucleartalent.github.io/Course2ManyBodyMethods/doc/pub/forces/ipynb/forces.ipynb)
+[ipynb file](http://omposarc.github.io/nuct-cc-many-body-methods/doc/pub/forces/ipynb/forces.ipynb)
 
 bariongenesisn & used baryon symbols in Classicmusic
 
